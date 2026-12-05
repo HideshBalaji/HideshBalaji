@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="assets/gif.gif" alt="Literally me">
+    <img src="assets/rage-quit.gif" alt="Literally me">
 </p>
 
 <br>
